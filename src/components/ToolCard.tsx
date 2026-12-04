@@ -43,6 +43,7 @@ const iconGradients: Record<string, string> = {
   'parking': 'linear-gradient(135deg, #EF4444, #DC2626)',
   'claim-advisor': 'linear-gradient(135deg, #008182, #31D7CA)',
   'brite-shadow': 'linear-gradient(135deg, #008182, #31D7CA)',
+  'brite-data': 'linear-gradient(135deg, #3B82F6, #31D7CA)',
 };
 
 interface ToolCardProps {
