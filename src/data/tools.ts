@@ -37,6 +37,13 @@ export const tools: Tool[] = [
     icon: 'graduation-cap',
   },
   {
+    id: 'brite-data',
+    name: 'BriteData',
+    description: 'Internal reports & KPIs for agents, jewelers, appraisals and more',
+    url: 'https://brite-data-bs2oux2teq-uc.a.run.app/',
+    icon: 'bar-chart-3',
+  },
+  {
     id: 'brite-mail',
     name: 'BriteMail',
     description: 'Automated sales emails & smart replies that close deals faster',
