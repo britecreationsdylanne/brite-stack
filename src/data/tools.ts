@@ -51,6 +51,13 @@ export const tools: Tool[] = [
     icon: 'send',
   },
   {
+    id: 'brite-rewards',
+    name: 'BriteRewards',
+    description: 'Send Bucks to teammates who crush it & cash yours in for gift cards',
+    url: 'https://briteco-rewards-29820647719.us-central1.run.app/',
+    icon: 'gift',
+  },
+  {
     id: 'brite-shadow',
     name: 'BriteShadow',
     description: 'Job shadowing, tracked and rewarded',
